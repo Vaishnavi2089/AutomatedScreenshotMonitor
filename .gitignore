@@ -1,0 +1,22 @@
+# ----- Python Virtual Environment -----
+.venv/
+venv/
+
+# ----- Environment Variables -----
+.env
+
+# ----- Python Cache -----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ----- Screenshot Images -----
+*.png
+
+# ----- macOS System Files -----
+.DS_Store
+
+# ----- IDE / Editor Files -----
+.idea/
+.vscode/
